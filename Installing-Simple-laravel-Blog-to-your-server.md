@@ -1,3 +1,7 @@
+> * Author: Marc Garcia Torrent
+> * Technology: Laravel 4.2
+> * Info: marc@magarrent.com
+
 ## Requeriments
 
 * PHP >= 5.4
